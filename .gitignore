@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments
+.venv/
+
+# Test and lint caches
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Keep folders in Git
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
